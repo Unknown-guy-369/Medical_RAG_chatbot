@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-huggingface
+chromadb
+python-dotenv
+pymupdf
+sentence-transformers
+tiktoken
